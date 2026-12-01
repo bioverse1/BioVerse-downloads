@@ -2,16 +2,16 @@
   "base": "1.2",
   "platforms": {
     "android": {
-      "patch": 10,
-      "url": "https://github.com/bioverse1/BioVerse-downloads/releases/download/patch-1.2-10/bioverse_1.2_p10.pck",
-      "sha256": "f4b7ad732e0192e07520688f868e0c693bf91f3f277c75eb0c6445588dfb8414",
-      "size": 318381348
+      "patch": 11,
+      "url": "https://github.com/bioverse1/BioVerse-downloads/releases/download/patch-1.2-11/bioverse_android_1.2_p11.pck",
+      "sha256": "6f80f8571c35d344952fbda9aa7aa8fe6d60f25a88eb8f86819fbdf61349edc9",
+      "size": 340863968
     },
     "windows": {
-      "patch": 10,
-      "url": "https://github.com/bioverse1/BioVerse-downloads/releases/download/patch-1.2-10/bioverse_1.2_p10.pck",
-      "sha256": "f4b7ad732e0192e07520688f868e0c693bf91f3f277c75eb0c6445588dfb8414",
-      "size": 318381348
+      "patch": 11,
+      "url": "https://github.com/bioverse1/BioVerse-downloads/releases/download/patch-1.2-11/bioverse_windows_1.2_p11.pck",
+      "sha256": "2cb79be48ebc25e574b279cf99e755b0fd0d7755bc5315a207a0e2c5ea91bb26",
+      "size": 340863968
     }
   }
 }
